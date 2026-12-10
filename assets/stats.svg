@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kusanagi&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  : 5063, Total PRs: 1530, Total Issues: 505, Contributed to (last year): 45</desc>
+        <desc id="descId">Total Commits  : 5063, Total PRs: 1531, Total Issues: 505, Contributed to (last year): 45</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 91.06793795125934;
+        stroke-dashoffset: 91.06793795072784;
       }
     }
   
